@@ -5,21 +5,21 @@
 class Freeagent < Formula
   desc "Command-line interface for the FreeAgent API"
   homepage "https://github.com/ohheyrj/freeagent"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.0/freeagent_0.3.0_darwin_x86_64.tar.gz"
-      sha256 "eaa72d4852f351f22e65f8efdade4dd8f727e36c4131c628fba41356f11c40de"
+      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.1/freeagent_0.3.1_darwin_x86_64.tar.gz"
+      sha256 "4c6210b9e3fd23020655baa8eb968fe6acfbb5f4ccce5a0ab0f9b87178e79b49"
 
       define_method(:install) do
         bin.install "freeagent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.0/freeagent_0.3.0_darwin_arm64.tar.gz"
-      sha256 "777e046b9c6257b9eb68dbcf2bb9648f6c482858fff72fa3bab60ce4cb5c5081"
+      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.1/freeagent_0.3.1_darwin_arm64.tar.gz"
+      sha256 "f9b379163d040b7a1a2c657c9aa9c0ea0888741c0cfb140ff37436becd3ac6cd"
 
       define_method(:install) do
         bin.install "freeagent"
@@ -29,15 +29,15 @@ class Freeagent < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.0/freeagent_0.3.0_linux_x86_64.tar.gz"
-      sha256 "3309c7727d690503be205697e2841ddcc7f489f38078e407269fc3554e83951b"
+      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.1/freeagent_0.3.1_linux_x86_64.tar.gz"
+      sha256 "067ae5a014ec707a33c86de033660941f035b280d787132e087f517df58401fa"
       define_method(:install) do
         bin.install "freeagent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.0/freeagent_0.3.0_linux_arm64.tar.gz"
-      sha256 "c32762a5915bdb78939671272f4e087be0b6d74615316d54411c5b2856d44601"
+      url "https://github.com/ohheyrj/freeagent/releases/download/v0.3.1/freeagent_0.3.1_linux_arm64.tar.gz"
+      sha256 "6e37a84346e375d4d72d166178bd7cdcff562a18053f11a22ae5b252ca212732"
       define_method(:install) do
         bin.install "freeagent"
       end
